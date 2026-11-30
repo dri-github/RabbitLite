@@ -1,0 +1,23 @@
+<Project>
+  <PropertyGroup>
+    <Authors>dri-github</Authors>
+    <Company>dri-github</Company>
+    <Description>A lightweight, high-performance wrapper for RabbitMQ.Client (v7.x)</Description>
+    <PackageTags>rabbitmq;messaging;dotnet;lightweight</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://github.com</PackageProjectUrl>
+    <RepositoryUrl>https://github.com.git</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <EmbedUntrackedSources>true</EmbedUntrackedSources>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="$(MSBuildThisFileDirectory)README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+</Project>
